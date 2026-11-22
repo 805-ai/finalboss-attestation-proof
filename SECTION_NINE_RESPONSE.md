@@ -1,0 +1,31 @@
+# Section 9 Response
+
+arXiv:2610.35835 — I-HITL: Inalienable Human-in-the-Loop (Breckenridge, Vilardell, Wang, Zhang, Juels; Cornell Tech, Yale, IC3). Revised October 30, 2026.
+
+## The open problem (Section 9)
+
+The paper's open problems section asks for: "such work would begin by establishing a local service S isolated from the agent, e.g., in a hardware enclave, with a trusted entity T likewise outside the agent's reach."
+
+## What FinalBoss shipped
+
+- eBPF gate at ring zero. The gate is not software the agent can reach.
+- No receipt, no run. Every inference, tool call, and egress attempt gets an ML-DSA-65 signed cryptographic receipt before any effect lands on a protected resource.
+- Fail-closed. If the gate cannot sign, the action does not execute.
+- Independently verified: VoltageGPU verified 29 of 29 bundles offline with voltage-verify 0.2.3. SHA256SUMS.txt at bundles/SHA256SUMS.txt is the fingerprint for every file. Ring zero run at bundles/ring_zero_20261027T172151Z (phase D smoke, phase E long run).
+- 36 patents filed pro se. 19/240,581 allowed on first action September 29, 2026 (examiner Sangseok Park, Art Unit 2499). PCT paid on the spine (19/770,293).
+
+## Why this answers Section 9
+
+The paper proves software approval channels co-residing with the agent fail in principle (Theorem 4) and in practice (Section 3). Countersign moves approval to a phone enclave but still fails when the agent reaches stored credentials or an authenticated browser session. FinalBoss does not move approval. It moves enforcement below the model entirely: kernel-level, signed, hash-chained, independently re-verifiable by a third party who was not in the room.
+
+## Verify yourself
+
+git clone https://github.com/805-ai/finalboss-attestation-proof
+cd finalboss-attestation-proof
+# check bundles/SHA256SUMS.txt against every file in bundles/
+
+## Contact
+
+Abraham Manzano, Founder & CEO, FinalBoss Technology Inc.
+abraham@finalbosstech.com
+finalbosstech.com
