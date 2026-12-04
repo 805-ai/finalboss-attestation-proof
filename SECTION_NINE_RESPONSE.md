@@ -1,6 +1,6 @@
 # Section 9 Response
 
-arXiv:2610.35835 — I-HITL: Inalienable Human-in-the-Loop (Breckenridge, Vilardell, Wang, Zhang, Juels; Cornell Tech, Yale, IC3). Revised October 30, 2026.
+arXiv:2610.35835, I-HITL: Inalienable Human-in-the-Loop (Breckenridge, Vilardell, Wang, Zhang, Juels; Cornell Tech, Yale, IC3). Revised October 30, 2026.
 
 ## The open problem (Section 9)
 
@@ -8,10 +8,10 @@ The paper's open problems section asks for: "such work would begin by establishi
 
 ## What FinalBoss shipped
 
-- eBPF gate at ring zero. The gate is not software the agent can reach.
-- No receipt, no run. Every inference, tool call, and egress attempt gets an ML-DSA-65 signed cryptographic receipt before any effect lands on a protected resource.
+- eBPF gate at ring zero. From build 7 on, the gate is not software the agent can reach.
+- No receipt, no run. Every inference, tool call, and egress attempt gets an ML-DSA-87 signed cryptographic receipt before any effect lands on a protected resource.
 - Fail-closed. If the gate cannot sign, the action does not execute.
-- Independently verified: VoltageGPU verified 29 of 29 bundles offline with voltage-verify 0.2.3. SHA256SUMS.txt at bundles/SHA256SUMS.txt is the fingerprint for every file. Ring zero run at bundles/ring_zero_20261027T172151Z (phase D smoke, phase E long run).
+- VoltageGPU ran voltage-verify 0.2.3 on all 29 attestation bundles from FinalBoss's October 27 runs. All 29 returned VERIFIED. SHA256SUMS.txt at bundles/SHA256SUMS.txt is the fingerprint for every file. Ring zero run at bundles/ring_zero_20261027T172151Z (phase D smoke, phase E long run).
 - 36 patents filed pro se. 19/240,581 allowed on first action September 29, 2026 (examiner Sangseok Park, Art Unit 2499). PCT paid on the spine (19/770,293).
 
 ## Why this answers Section 9
