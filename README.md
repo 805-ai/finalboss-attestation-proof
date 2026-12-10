@@ -1,4 +1,4 @@
-# FinalBoss on an attested H100: 33 bundles, 33 VERIFIED
+# FinalBoss on attested H100s: 33 bundles, 33 VERIFIED
 
 **What this is.** On October 27, 2026, FinalBoss Technology Inc. ran two of its engines, audited and hardened with Claude Mythos 5.1, inside an Intel TDX confidential VM with an NVIDIA H100 on VoltageGPU: the kernel gate (ring zero) and BEAST. During those runs the VM produced 29 attestation bundles. Each bundle binds a fresh challenge and a statement about the workload to an Intel TDX quote (signed by the CPU, chained to Intel's root) and to NVIDIA attestation tokens (signed by NVIDIA, chained to NVIDIA's root).
 
