@@ -13,7 +13,7 @@ The paper's open problems section asks for: "such work would begin by establishi
 - In build 7.1, ALLOW receipts are signed with Ed25519 and ML-DSA-87. The post-quantum signature adds about 3 ms to a 10.5 ms median connection (16.5 ms p99). Kernel refusal receipts are signed with Ed25519 (github.com/805-ai/finalboss-71-proof).
 - Fail-closed. If the gate cannot sign, the action does not execute.
 - VoltageGPU ran voltage-verify 0.2.3 on all 29 attestation bundles from FinalBoss's October 27 runs. All 29 returned VERIFIED. SHA256SUMS.txt at bundles/SHA256SUMS.txt is the fingerprint for every file. Ring zero run at bundles/ring_zero_20261027T172151Z (phase D smoke, phase E long run).
-- 36 patents filed pro se. 19/240,581 allowed on first action September 29, 2026 (examiner Sangseok Park, Art Unit 2499). PCT paid on the spine (19/770,293).
+- One patent issued: U.S. Patent No. 12,840,890, consent governance for synthetic voice and likeness. The gate and its receipts are patent pending.
 
 ## Why this answers Section 9
 
